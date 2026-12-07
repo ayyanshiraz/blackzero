@@ -2646,9 +2646,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
     {
-    // NOTE: slug changed from "ai-for-people-with-disabilities". Add a 301 redirect from the old URL.
-    // NOTE: the original body linked to /services/custom-ai-software-development and /services/web-portal-development. Neither is a live URL in your sitemap. I replaced them with /services/custom-ai-software-development and /services/web-portal-development.
-    // NOTE: I removed the original claims that AI "ensures" ADA compliance and the exoskeleton row, which is outside your service scope. I added the DOJ Title II rule and a warning about overlay widgets. The rule's compliance dates were extended in April 2026, so the body deliberately gives no dates. Have counsel review it before publishing.
     id: 55,
     slug: "accessible-software-development-wcag-ai-enterprise-platforms",
     title: "Accessible Software Development: Building WCAG-Compliant, AI-Assisted Enterprise Platforms",
