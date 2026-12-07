@@ -33,6 +33,156 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+    id: 83,
+    slug: 'schema-markup-b2b-technology-companies-ai-citations',
+    title: 'Schema Markup for B2B Technology Companies: Structured Data That Earns AI Answer-Engine Citations',
+    date: 'December 7, 2026',
+    imageUrl: '/Blogs/blog83.webp',
+    excerpt: 'Schema markup for B2B technology companies is a layer of JSON-LD code that tells machines who you are, what you sell, and who wrote each page. Google, Bing, and AI assistants read it to figure out which brand, product, and person a page is really about.',
+    seoTitle: 'Schema Markup for B2B Tech Companies: AI Citations Guide',
+    metaDescription: 'Schema markup for B2B technology companies: Organization, Service, Article, and FAQ structured data that helps search and AI engines understand you.',
+    focusKeyPhrase: 'schema markup for B2B',
+    seoKeyPhrase: 'schema markup for B2B',
+    imgAltText: 'Schema markup for B2B technology companies showing Organization, Service, Article, and FAQ JSON-LD structured data feeding search and AI answer engines',
+    seoKeywords: [
+      'schema markup for B2B',
+      'schema markup for B2B technology companies',
+      'structured data for AI search',
+      'entity SEO',
+      'JSON-LD implementation'
+    ],
+    content: `
+       <p class="mb-6 leading-relaxed">
+        Schema markup for B2B technology companies is a layer of JSON-LD code that tells machines who you are, what you sell, and who wrote each page. Google, Bing, and AI assistants read it to figure out which brand, product, and person a page is really about.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        That clarity can make your content easier to pull into an answer. It cannot promise a citation, though, and anyone selling that promise is guessing. This guide covers what to mark up, how to ship it cleanly, and how to keep it accurate after launch.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Why Structured Data Matters for AI Search and Entity SEO</h3>
+      <p class="mb-6 leading-relaxed">
+        Answer engines do not read a page the way a person does. They try to work out which entities appear in it, such as a company, a product, or an author, and how those entities connect. That job sits at the core of entity SEO: making your brand so unambiguous that it cannot be mistaken for a similarly named firm. Search engines keep those relationships in a knowledge graph, and clean markup is one of the few ways to feed it directly.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        This is where structured data for AI search earns its place. When Google builds AI Overviews, or another assistant assembles a reply, explicit labels cut the guesswork about your name, services, and expertise. Still, markup is only one input. Content quality, backlinks, and third-party mentions carry weight too, and no tag forces a citation. Consistency matters as well, so use the same company name, description, and URL everywhere. For the wider strategic picture, our breakdown of <a href="/blogs/seo-vs-aeo-vs-geo-strategy" class="text-blue-600 hover:underline font-semibold">SEO vs AEO vs GEO strategy</a> is a handy companion.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Which Schema Types B2B Technology Sites Need</h3>
+      <p class="mb-6 leading-relaxed">
+        Most projects involving schema markup for B2B go wrong by tagging everything in sight. Start with a short list and match it to each page template instead.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        The organization schema lives on the homepage and anchors your brand. Fill in the legal name, logo, and URL, plus a sameAs property that points to your LinkedIn page, Crunchbase profile, and other official listings. Service schema goes on each offer page and describes what you deliver, who it is for, and where you operate.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        Article and author markup belongs on blog posts and ties each one to a real person with real credentials. Add FAQ Page schema only when a visible question-and-answer block exists on the page. Done in this order, schema markup for B2B stays lean and easy to maintain.
+      </p>
+
+      <div class="overflow-x-auto mb-8 mt-4">
+        <table class="min-w-full bg-white border border-gray-200">
+          <thead>
+            <tr class="bg-gray-100 border-b border-gray-200">
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Schema Type</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Where to Use It</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Key Properties</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Search and AI Benefit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Organization</td>
+              <td class="py-3 px-4 text-gray-600">Homepage, about page</td>
+              <td class="py-3 px-4 text-gray-600">name, url, logo, sameAs, contactPoint</td>
+              <td class="py-3 px-4 text-gray-600">Anchors the brand through one site-wide Organization schema block</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Service</td>
+              <td class="py-3 px-4 text-gray-600">Each service page</td>
+              <td class="py-3 px-4 text-gray-600">name, description, provider, areaServed, serviceType</td>
+              <td class="py-3 px-4 text-gray-600">Connects every offer to the company entity</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Article / BlogPosting</td>
+              <td class="py-3 px-4 text-gray-600">Blog posts</td>
+              <td class="py-3 px-4 text-gray-600">headline, datePublished, dateModified, author, image</td>
+              <td class="py-3 px-4 text-gray-600">Signals freshness and authorship</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">FAQPage</td>
+              <td class="py-3 px-4 text-gray-600">Pages with visible Q&amp;A</td>
+              <td class="py-3 px-4 text-gray-600">mainEntity, Question, acceptedAnswer</td>
+              <td class="py-3 px-4 text-gray-600">Packages short answers for extraction</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">BreadcrumbList</td>
+              <td class="py-3 px-4 text-gray-600">Every inner page</td>
+              <td class="py-3 px-4 text-gray-600">itemListElement, position, name, item</td>
+              <td class="py-3 px-4 text-gray-600">Clarifies how the site is organized</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 text-gray-800">Person (author)</td>
+              <td class="py-3 px-4 text-gray-600">Author bios</td>
+              <td class="py-3 px-4 text-gray-600">name, jobTitle, worksFor, sameAs</td>
+              <td class="py-3 px-4 text-gray-600">Links expertise to a named individual</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">Page-to-Schema Mapping</h4>
+      <p class="mb-8 leading-relaxed">
+        Your homepage gets Organization and WebSite markup. Service pages get Service plus BreadcrumbList. Blog posts carry BlogPosting, Person, and BreadcrumbList. Author pages need Person and nothing else. Keep that map in a shared document so designers, writers, and developers all work from the same list.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Implementing JSON-LD in a Next.js Site</h3>
+      <p class="mb-6 leading-relaxed">
+        Good JSON-LD implementation starts on the server. In a Next.js build, generate each block from the same content source that renders the page, then output it inside a script tag of type application/ld+json. Because the markup arrives in the initial HTML, crawlers see it without running any scripts. That is a big reason <a href="/services/web-portal-development" class="text-blue-600 hover:underline font-semibold">Next.js development with server-rendered markup</a> suits this kind of work.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        Keep one template per page type. A shared helper can return the company entity once, and service and article blocks can then reference it by @id, so you never declare the same business five times. Teams running schema markup for B2B at scale often store properties in CMS fields, which lets editors update them without waiting for a deployment. Whatever your setup, a dependable JSON-LD implementation only describes what visitors can actually see.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">Common Implementation Errors mismatch with page content, duplicate entities</h4>
+      <p class="mb-8 leading-relaxed">
+        Two problems keep showing up. The first is a mismatch: a price, job title, or FAQ answer sits in the code, but the page never displays it. The second is duplicate entities, which usually happen when a plugin and a custom component both inject their own Organization block. Either one chips away at trust in your schema markup for B2B setup.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Validating, Monitoring, and Measuring Impact</h3>
+      <p class="mb-6 leading-relaxed">
+        Run every template through the Rich Results Test before launch, then test the live URL again after release. Search Console enhancement reports flag errors and warnings across the whole site, so check them weekly for the first month.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        Measuring structured data for AI search is fuzzier. Watch referral traffic from chat assistants in your analytics, and keep a monthly set of test prompts about your category, noting whether your company gets named. Treat the results as directional. A lift in branded searches after you clean up your schema markup for B2B pages is a good sign, even if you cannot prove cause and effect.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Governance: Keeping Schema Accurate Over Time</h3>
+      <p class="mb-8 leading-relaxed">
+        Give the markup one owner, usually an SEO lead working beside a developer. Add a markup check to your release checklist, and review your Organization schema every quarter for new offices, rebrands, or retired profiles. Stale facts in code are worse than no code at all.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Frequently Asked Questions</h3>
+      <h4 class="text-xl font-semibold mb-2 mt-4">1. Does schema markup help B2B companies appear in AI answers?</h4>
+      <p class="mb-6 leading-relaxed">
+        It helps engines understand who you are, which is a precondition for being cited, but it is one signal among many. Well-built schema markup for B2B sites reduces ambiguity. It does not guarantee a mention, and results vary by query and engine.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">2. Which schema types should a B2B software company start with?</h4>
+      <p class="mb-6 leading-relaxed">
+        Begin with Organization, Service, Article with a named author, and BreadcrumbList. Those four give structured data for AI search a solid base, and a small team can ship them in a single sprint. Add the FAQ type later, once a page carries real, visible questions.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">3. How do I test structured data?</h4>
+      <p class="mb-8 leading-relaxed">
+        Run each page through Google validator and watch the Search Console reports. Then read the markup next to the visible text and confirm they tell the same story.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Ready to Audit Your Markup?</h3>
+      <p class="mb-6 leading-relaxed">
+        Want a second pair of eyes? Black Zero team will review your schema markup for B2B setup, check entity consistency across your pages, and hand back a prioritized fix list. Book a structured-data and entity audit with our <a href="/services/hybrid-seo" class="text-blue-600 hover:underline font-semibold">Hybrid SEO, GEO, and AEO services</a> team.
+      </p>
+    `,
+  },
+  {
     id: 82,
     slug: "wordpress-to-nextjs-migration-enterprise-seo-plan",
     title: "WordPress to Next.js Migration for Enterprise Sites: An SEO-Safe Plan That Protects Rankings",
