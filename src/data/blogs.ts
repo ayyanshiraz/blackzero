@@ -3260,9 +3260,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
     {
-    // NOTE: slug changed from "how-ai-traffic-enforcement-changes-road-safety". Add a 301 redirect from the old URL.
-    // NOTE: the original body linked to /services/custom-ai-software-development, which is not a live URL. I replaced it with /services/custom-ai-software-development.
-    // NOTE: I removed the unsupported claims from the original: "high precision", "reducing congestion and emergency response times", and the "24/7 vs traditional" comparison table. I added a privacy and state-law section. Legality of automated enforcement varies by state, so have counsel review before publishing.
     id: 47,
     slug: "computer-vision-intelligent-transportation-systems-architecture",
     title: "Computer Vision for Intelligent Transportation Systems: Architecture of an Automated Traffic Analytics Platform",
