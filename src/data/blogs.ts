@@ -4455,9 +4455,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
     {
-    // NOTE: slug changed from "sphere-las-vegas-digital-design-impact". Add a 301 redirect from the old URL.
-    // NOTE: the original linked to /services/3d-animation-explainer-videos. I used /services/3d-animation-explainer-videos, the URL currently live in your sitemap. If you have already renamed that service URL, swap the link.
-    // NOTE: "Sphere" is a third-party trademark. I added a non-affiliation line at the end of the body and removed the original "uncompressed visual telemetry" claim, which I could not verify. Display specs are from public reporting.
     id: 27,
     slug: "immersive-display-engineering-real-time-rendering-pipelines",
     title: "Immersive Display Engineering: Real-Time Rendering and Media Pipeline Lessons from the Sphere",
