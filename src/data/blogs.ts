@@ -4245,9 +4245,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
     {
-    // NOTE: slug changed from "satellite-surveillance-ai-tracking". Add a 301 redirect from the old URL.
-    // NOTE: the original body linked to /services/custom-ai-software-development, which is not a live URL. I replaced it with /services/custom-ai-software-development.
-    // NOTE: I reframed "surveillance" as commercial supply chain visibility, which fits a CTO audience and avoids defense-adjacent search intent. I also removed the original claim that detection protects "US maritime supply chains in real time", which depends on data revisit rates you do not control.
     id: 30,
     slug: "geospatial-ai-maritime-supply-chain-visibility-satellite-data",
     title: "Geospatial AI for Maritime Supply Chain Visibility: Satellite Data Pipeline Architecture",
@@ -4357,10 +4354,7 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
    {
-    // NOTE: slug changed from "glassmorphism-usa-brand-identity-trends". Add a 301 redirect from the old URL.
-    // NOTE: the original body linked to /services/web-portal-development and /services/3d-animation-explainer-videos. Neither is a live URL in your sitemap. I replaced them with /services/web-portal-development and /services/3d-animation-explainer-videos. If you have already renamed those service URLs, swap the links.
-    // NOTE: I removed unsupported claims from the original: "hardware-accelerated", "ultra-fast", and the flat-vs-glass table that implied flat design has a "template feel". The post is now framed around performance, accessibility, and design-system engineering instead of brand identity.
-    id: 28,
+   id: 28,
     slug: "glassmorphism-enterprise-ui-design-system-engineering",
     title: "Glassmorphism in Enterprise UI: Performance, Accessibility, and Design System Engineering",
     date: "June 8, 2026",
