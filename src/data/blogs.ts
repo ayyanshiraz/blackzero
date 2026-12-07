@@ -2979,10 +2979,7 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
   {
-    // NOTE: slug changed from "build-your-own-jarvis-ai-guide". Add a 301 redirect from the old URL. "Jarvis" is a Marvel trademark and drew hobbyist search intent, so I removed it everywhere.
-    // NOTE: the original body linked to /services/custom-ai-software-development, which is not a live URL. I replaced it with /services/ai-software-hub.
-    // NOTE: I removed overclaims from the original: "near-zero network latency", "Absolutely" safer for local models, and the FAQ answer that speech recognition is required. The new FAQ answers are hedged and technically accurate.
-    id: 50,
+   id: 50,
     slug: "enterprise-voice-ai-assistant-architecture-llm-speech",
     title: "Enterprise Voice AI Assistant Architecture: Speech Recognition, LLM Orchestration, and Secure Tool Use",
     date: "August 10, 2026",
