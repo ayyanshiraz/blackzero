@@ -3519,10 +3519,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
     {
-    // NOTE: slug changed from "how-ai-facial-age-estimation-works-webcam". Add a 301 redirect from the old URL.
-    // NOTE: the original body linked to /services/custom-ai-software-development, which is not a live URL. I replaced it with /services/custom-ai-software-development, and also dropped the /privacy-policy link, which pointed at your own policy rather than the topic.
-    // NOTE: I removed claims from the original that a CTO or legal team could challenge: the "1 to 3 year margin of error" figure, the absolute "No" answers on spoofing, and "frames are processed and deleted instantly". Restore them only if you can document them for your own system.
-    // NOTE: I added a biometric-privacy section (Illinois BIPA, Texas, Washington), the main US compliance issue for face-based tools. Have counsel review it before publishing.
     id: 44,
     slug: "facial-age-estimation-architecture-age-assurance-usa",
     title: "Facial Age Estimation Architecture: Building Privacy-First Age Assurance for US Platforms",
