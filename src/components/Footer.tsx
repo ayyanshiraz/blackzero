@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useMediaQuery } from "react-responsive";
 import { usePathname } from "next/navigation";
 
+const MAIN_SITE_URL = "https://www.blackzero.org";
+
 const FooterSection = () => {
   const isMobile = useMediaQuery({
     query: "(max-width: 768px)",
@@ -71,37 +73,37 @@ const FooterSection = () => {
                 Quick Links
               </p>
               <Link
-                href="/"
+                href={`${MAIN_SITE_URL}/`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Home
               </Link>
               <Link
-                href="/projects"
+                href={`${MAIN_SITE_URL}/projects`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Portfolio
               </Link>
               <Link
-                href="/blogs"
+                href={`${MAIN_SITE_URL}/blogs`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Our Blogs
               </Link>
               <Link
-                href="/ecommerce-success"
+                href={`${MAIN_SITE_URL}/ecommerce-success`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Ecommerce Success
               </Link>
               <Link
-                href="/careers"
+                href={`${MAIN_SITE_URL}/careers`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Careers
               </Link>
               <Link
-                href="/privacy-policy"
+                href={`${MAIN_SITE_URL}/privacy-policy`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Privacy Policy
@@ -113,37 +115,37 @@ const FooterSection = () => {
                 Services
               </p>
               <Link
-                href="/services/custom-ai-software-development"
+                href={`${MAIN_SITE_URL}/services/custom-ai-software-development`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Custom AI &amp; Software
               </Link>
               <Link
-                href="/services/data-analytics"
+                href={`${MAIN_SITE_URL}/services/data-analytics`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Data Analytics &amp; BI
               </Link>
               <Link
-                href="/services/web-portal-development"
+                href={`${MAIN_SITE_URL}/services/web-portal-development`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Web &amp; Portal Systems
               </Link>
               <Link
-                href="/services/hybrid-seo"
+                href={`${MAIN_SITE_URL}/services/hybrid-seo`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 Hybrid SEO, GEO &amp; AEO
               </Link>
               <Link
-                href="/services/marketing"
+                href={`${MAIN_SITE_URL}/services/marketing`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 B2B Marketing
               </Link>
               <Link
-                href="/services/3d-animation-explainer-videos"
+                href={`${MAIN_SITE_URL}/services/3d-animation-explainer-videos`}
                 className="mb-2 hover:text-light-brown transition-colors"
               >
                 3D Animation Studio
