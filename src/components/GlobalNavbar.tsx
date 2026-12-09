@@ -6,6 +6,8 @@ import { usePathname } from "next/navigation";
 import { PRODUCTS_URL, TURNITIN_URL } from "@/lib/siteUrls";
 import SplashCursor from "../components/ui/splash-cursor";
 
+const MAIN_SITE_URL = "https://www.blackzero.org";
+
 interface DropdownProps {
     title: string;
     items: { name: string; href: string }[];
@@ -49,7 +51,7 @@ const MobileDropdown = ({ title, items, mainHref, onLinkClick }: { title: string
         <div className="flex flex-col items-center w-full">
             <div className="relative flex items-center justify-center">
                 <Link href={mainHref} className="py-4 text-xl font-bold" onClick={onLinkClick}>{title}</Link>
-                <button onClick={() => setIsOpen(!isOpen)} className="absolute left-full ml-1 p-2 text-white/70">
+                <button type="button" onClick={() => setIsOpen(!isOpen)} className="absolute left-full ml-1 p-2 text-white/70">
                     <svg className={`w-5 h-5 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M19 9l-7 7-7-7"></path>
                     </svg>
@@ -100,20 +102,19 @@ export default function GlobalNavbar() {
     }
 
     const servicesItems = [
-        { name: "AI and Software Hub", href: "/services/custom-ai-software-development" },
-        { name: "Data Analytics", href: "/services/data-analytics" },
-        { name: "Advanced Website and Portal Systems", href: "/services/web-portal-development" },
-        { name: "Enterprise Resource Planning (ERP)", href: "/services/custom-erp-development" },
-        { name: "Customer Relationship Management (CRM)", href: "/services/custom-crm-development" },
-        { name: "Creative Design and Animation Studio", href: "/services/3d-animation-explainer-videos" },
-         { name: "Hybrid SEO Services", href: "/services/hybrid-seo" },
-        { name: "Marketing", href: "/services/marketing" },
-       
+        { name: "AI and Software Hub", href: `${MAIN_SITE_URL}/services/custom-ai-software-development` },
+        { name: "Data Analytics", href: `${MAIN_SITE_URL}/services/data-analytics` },
+        { name: "Advanced Website and Portal Systems", href: `${MAIN_SITE_URL}/services/web-portal-development` },
+        { name: "Enterprise Resource Planning (ERP)", href: `${MAIN_SITE_URL}/services/custom-erp-development` },
+        { name: "Customer Relationship Management (CRM)", href: `${MAIN_SITE_URL}/services/custom-crm-development` },
+        { name: "Creative Design and Animation Studio", href: `${MAIN_SITE_URL}/services/3d-animation-explainer-videos` },
+        { name: "Hybrid SEO Services", href: `${MAIN_SITE_URL}/services/hybrid-seo` },
+        { name: "Marketing", href: `${MAIN_SITE_URL}/services/marketing` },
     ];
 
     const aboutItems = [
-        { name: "About Us", href: "/about" },
-        { name: "Our Team", href: "/team" },
+        { name: "About Us", href: `${MAIN_SITE_URL}/about` },
+        { name: "Our Team", href: `${MAIN_SITE_URL}/team` },
     ];
 
     const headerClassName = `fixed top-0 left-0 w-full z-[100] bg-white transition-all duration-500 ${hasMounted && scrolled ? "py-2 shadow-md" : "py-4"}`;
@@ -159,7 +160,7 @@ export default function GlobalNavbar() {
                 
                 <div className="container mx-auto flex items-center justify-between px-6 md:px-8 lg:px-10 h-14 md:h-16 relative z-[120]">
                     
-                    <Link href="https://www.blackzero.org" className="text-white flex items-center gap-3 transition-transform duration-300 hover:scale-105">
+                    <Link href={`${MAIN_SITE_URL}/`} className="text-white flex items-center gap-3 transition-transform duration-300 hover:scale-105">
                         <div className="w-10 h-10 md:w-11 md:h-11 overflow-hidden rounded-full flex items-center justify-center">
                             <video
                                 className="w-full h-full object-cover pointer-events-none"
@@ -183,24 +184,24 @@ export default function GlobalNavbar() {
                     </Link>
 
                     <div className="hidden lg:flex items-center justify-center flex-grow gap-4 xl:gap-6">
-                        <Dropdown title="Services" items={servicesItems} mainHref="/services" />
+                        <Dropdown title="Services" items={servicesItems} mainHref={`${MAIN_SITE_URL}/services`} />
                         <Link href={TURNITIN_URL} target="_blank" className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">AI Content Detector</Link>
                         <Link href={PRODUCTS_URL} target="_blank" className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">Products</Link>
-                        <Dropdown title="About" items={aboutItems} mainHref="/about" />
-                        <Link href="/projects" className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">Portfolio</Link>
+                        <Dropdown title="About" items={aboutItems} mainHref={`${MAIN_SITE_URL}/about`} />
+                        <Link href={`${MAIN_SITE_URL}/projects`} className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">Portfolio</Link>
                     </div>
 
                     <div className="hidden lg:flex items-center justify-end gap-3">
-                        <Link href="/customized-solutions" className="bg-white text-black px-7 py-2.5 rounded-full text-base font-bold hover:bg-gray-200 transition-all duration-300 active:scale-95">
+                        <Link href={`${MAIN_SITE_URL}/customized-solutions`} className="bg-white text-black px-7 py-2.5 rounded-full text-base font-bold hover:bg-gray-200 transition-all duration-300 active:scale-95">
                             Customized Solutions
                         </Link>
-                        <Link href="/contact" className="bg-white text-black px-7 py-2.5 rounded-full text-base font-bold hover:bg-gray-200 transition-all duration-300 active:scale-95">
+                        <Link href={`${MAIN_SITE_URL}/contact`} className="bg-white text-black px-7 py-2.5 rounded-full text-base font-bold hover:bg-gray-200 transition-all duration-300 active:scale-95">
                             Contact Us
                         </Link>
                     </div>
 
                     <div className="lg:hidden">
-                        <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="text-white p-2 z-50 relative">
+                        <button type="button" onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="text-white p-2 z-50 relative">
                             <div className={`h-0.5 w-6 bg-white transition-all duration-300 ${mobileMenuOpen ? "rotate-45 translate-y-1" : "mb-1.5"}`}></div>
                             <div className={`h-0.5 w-6 bg-white transition-all duration-300 ${mobileMenuOpen ? "-rotate-45 -translate-y-1" : ""}`}></div>
                         </button>
@@ -209,15 +210,15 @@ export default function GlobalNavbar() {
 
                 {mobileMenuOpen && (
                     <div className="lg:hidden bg-black/95 backdrop-blur-2xl text-white py-8 absolute top-[calc(100%+1rem)] left-0 w-full max-h-[70vh] overflow-y-auto flex flex-col items-center border border-white/10 rounded-[2.5rem] shadow-2xl z-[120]">
-                        <MobileDropdown title="Services" items={servicesItems} mainHref="/services" onLinkClick={handleMobileLinkClick} />
+                        <MobileDropdown title="Services" items={servicesItems} mainHref={`${MAIN_SITE_URL}/services`} onLinkClick={handleMobileLinkClick} />
                         <Link href={TURNITIN_URL} target="_blank" className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>AI Content Detector</Link>
                         <Link href={PRODUCTS_URL} target="_blank" className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>Products</Link>
-                        <MobileDropdown title="About" items={aboutItems} mainHref="/about" onLinkClick={handleMobileLinkClick} />
-                        <Link href="/projects" className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>Portfolio</Link>
-                        <Link href="/customized-solutions" onClick={handleMobileLinkClick} className="mt-6 bg-white text-black px-12 py-4 rounded-full font-bold text-base">
+                        <MobileDropdown title="About" items={aboutItems} mainHref={`${MAIN_SITE_URL}/about`} onLinkClick={handleMobileLinkClick} />
+                        <Link href={`${MAIN_SITE_URL}/projects`} className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>Portfolio</Link>
+                        <Link href={`${MAIN_SITE_URL}/customized-solutions`} onClick={handleMobileLinkClick} className="mt-6 bg-white text-black px-12 py-4 rounded-full font-bold text-base">
                             Customized Solutions
                         </Link>
-                        <Link href="/contact" onClick={handleMobileLinkClick} className="mt-4 bg-white text-black px-12 py-4 rounded-full font-bold text-base">
+                        <Link href={`${MAIN_SITE_URL}/contact`} onClick={handleMobileLinkClick} className="mt-4 bg-white text-black px-12 py-4 rounded-full font-bold text-base">
                             Contact Us
                         </Link>
                     </div>
