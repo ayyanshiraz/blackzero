@@ -18,6 +18,149 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+    id: 86,
+    slug: 'migrate-salesforce-to-custom-crm-data-migration-plan',
+    title: 'How to Migrate From Salesforce to a Custom CRM: A 90-Day Data Migration and Cutover Plan',
+    date: 'December 14, 2026',
+    imageUrl: '/Blogs/blog86.webp',
+    excerpt: 'If you want to migrate from Salesforce to custom CRM without losing a quarter of your pipeline data, the short answer is this: audit what you actually use, clean it, map every object and field, test in a sandbox, run both systems in parallel, then switch over during a planned window.',
+    seoTitle: 'Migrate From Salesforce to a Custom CRM in 90 Days',
+    metaDescription: 'Audit your records, map every field, merge duplicates, test in a sandbox, run both systems side by side, then cut over from Salesforce on a date you set.',
+    focusKeyPhrase: 'migrate from Salesforce to custom CRM',
+    seoKeyPhrase: 'migrate from Salesforce to custom CRM',
+    imgAltText: '90-day Salesforce to custom CRM migration timeline with audit, mapping, parallel run, and cutover phases',
+    seoKeywords: [
+      'migrate from Salesforce to custom CRM',
+      'CRM data migration plan',
+      'Salesforce exit strategy',
+      'CRM cutover',
+      'custom CRM development'
+    ],
+    content: `
+      <h3 class="text-2xl font-semibold mb-4 mt-6">How to Migrate From Salesforce to a Custom CRM: A 90-Day Data Migration and Cutover Plan</h3>
+      <p class="mb-8 leading-relaxed">
+        If you want to migrate from Salesforce to custom CRM without losing a quarter of your pipeline data, the short answer is this: audit what you actually use, clean it, map every object and field, test in a sandbox, run both systems in parallel, then switch over during a planned window. Most focused projects fit inside roughly 90 days. The rest of this guide breaks down those weeks, shows where teams usually trip, and covers what to settle before anyone writes a line of import code.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">When Leaving Salesforce Makes Sense, and Contract Timing</h3>
+      <p class="mb-6 leading-relaxed">
+        Nobody rips out a CRM for fun. Usually it is a per-seat bill that keeps climbing, an object structure that fights how your reps sell, or integrations held together with workarounds. If two of those sound familiar, start sketching a Salesforce exit strategy.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        Start with the calendar, not the code. Contract renewal timing sets your deadline, and notice windows are often 30 to 90 days, so check the agreement now. Plan to migrate from Salesforce to custom CRM with the switch landing a few weeks before renewal. For the budget side, see our <a href="/blogs/custom-crm-software-development-us-vs-saas-tco" class="text-blue-600 hover:underline font-semibold">CRM total cost of ownership comparison</a>.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">The 90-Day Migration Plan</h3>
+      <p class="mb-6 leading-relaxed">
+        Think of the project as five phases with hard handoffs. A clear CRM data migration plan keeps one phase from bleeding into the next, and it gives leadership something concrete to check each Friday. The first two weeks are about knowing what you own: record volumes, fields anyone touched this year, and every integration that reads from Salesforce. Then data mapping and cleanup take the biggest slice of the calendar, since bad inputs are far cheaper to fix before import than after. That order is how most teams migrate from Salesforce to custom CRM without nasty surprises.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        Here is that CRM data migration plan broken into weeks, deliverables, and safeguards.
+      </p>
+
+      <div class="overflow-x-auto mb-8 mt-4">
+        <table class="min-w-full bg-white border border-gray-200">
+          <thead>
+            <tr class="bg-gray-100 border-b border-gray-200">
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Phase</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Weeks</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Deliverables</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Risk Control</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Audit and scope</td>
+              <td class="py-3 px-4 text-gray-600">1-2</td>
+              <td class="py-3 px-4 text-gray-600">Object inventory, field usage report, integration list</td>
+              <td class="py-3 px-4 text-gray-600">Name one data owner; freeze new custom fields</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Data mapping and cleanup</td>
+              <td class="py-3 px-4 text-gray-600">3-5</td>
+              <td class="py-3 px-4 text-gray-600">Field map, merge rules, cleaned export</td>
+              <td class="py-3 px-4 text-gray-600">Sign-off from sales, finance, and support leads</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Build and import</td>
+              <td class="py-3 px-4 text-gray-600">6-8</td>
+              <td class="py-3 px-4 text-gray-600">Custom CRM configured, trial import loaded</td>
+              <td class="py-3 px-4 text-gray-600">Reconcile record counts after every load</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Sandbox test and dual-system overlap</td>
+              <td class="py-3 px-4 text-gray-600">9-11</td>
+              <td class="py-3 px-4 text-gray-600">Acceptance results, reports matched to Salesforce</td>
+              <td class="py-3 px-4 text-gray-600">Written exit criteria before overlap starts</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 text-gray-800">CRM cutover and hypercare</td>
+              <td class="py-3 px-4 text-gray-600">12-13</td>
+              <td class="py-3 px-4 text-gray-600">Final delta import, Salesforce set to read-only</td>
+              <td class="py-3 px-4 text-gray-600">Backup snapshot and rollback plan ready</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Data Mapping, Cleanup, and Import</h3>
+      <p class="mb-6 leading-relaxed">
+        Mapping is where migrations quietly succeed or fail. Export your object model and custom fields, then mark each one keep, merge, rename, or drop. A plain spreadsheet works: Salesforce field, new field, data type, approver. Solid data mapping also covers picklist values, record owners, and the links between accounts, contacts, and opportunities, because broken relationships cause most import errors.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        Next, deduplication. Agree on match rules, like email plus company domain, before anyone merges a thing, and decide which record wins when two disagree. At 200,000 contacts, hand-merging is not realistic, so script it and review a sample.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        For the pull itself, combine API export and bulk data tools. Bulk handles big tables of accounts and activities fast; the API suits smaller relational pulls and the final delta sync. Keep each Salesforce record ID in a legacy field so every migrated row traces back. That habit pays off when you migrate from Salesforce to custom CRM and someone asks where a number came from.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">What to Leave Behind</h4>
+      <p class="mb-8 leading-relaxed">
+        Not everything deserves a move. Migrate live accounts, open and recent opportunities, two to three years of activity, and the custom fields people report on. Archive old closed deals, dead leads, and bulky attachments in cold storage with a searchable index. If nobody has opened a record in 24 months, archive it.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Testing, Parallel Run, and Cutover</h3>
+      <p class="mb-6 leading-relaxed">
+        Run sandbox testing against a copy of production data before real users touch anything. Check the boring items first, like record counts, owners, required fields, and report totals. Then test the awkward ones: duplicate rules, permissions, and every integration triggered by a deal-stage change. Skipping this is the quickest way to turn a plan to migrate from Salesforce to custom CRM into a fire drill.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        After acceptance tests pass, begin the parallel run. Reps work in the new system while Salesforce stays available for comparison. Set exit criteria up front, such as two straight weeks of matching pipeline totals and no open severity-one bugs.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        Pick a quiet weekend away from quarter-end for the CRM cutover. Back everything up, run the final delta import, switch Salesforce to read-only, and keep the rollback plan within reach. A good CRM cutover is a boring one.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Adoption, Training, and Post-Migration Metrics</h3>
+      <p class="mb-6 leading-relaxed">
+        Even teams that migrate from Salesforce to custom CRM flawlessly can stall if people drift back to old habits. User adoption and training should be role-based: reps get a short pipeline walkthrough, managers learn forecasting and reports, and admins study the permission model. Name a champion on every team and offer daily drop-in help during hypercare.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        Track a few numbers for 60 days: duplicate rate, share of required fields filled, weekly active users, and whether pipeline totals still reconcile with finance. Once they hold steady, close your Salesforce exit strategy by canceling licenses and archiving the final export. If one customer view is the bigger goal, read up on a <a href="/blogs/unified-omnichannel-crm-development-usa" class="text-blue-600 hover:underline font-semibold">unified omnichannel CRM</a> next.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Frequently Asked Questions</h3>
+      <h4 class="text-xl font-semibold mb-2 mt-4">How long does it take to migrate from Salesforce to a custom CRM?</h4>
+      <p class="mb-6 leading-relaxed">
+        About 90 days is realistic for a focused scope. Teams that migrate from Salesforce to custom CRM with heavy integrations, millions of records, or several business units usually need longer, so scope those pieces early. Smaller teams with clean data sometimes finish sooner.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">Which records belong in the migration?</h4>
+      <p class="mb-6 leading-relaxed">
+        A sound CRM data migration plan moves accounts, contacts, opportunities, activities, and the custom fields your reports rely on. Archive the rest, including old closed-lost deals, stale leads, and large attachments.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">Can we run Salesforce and the new CRM in parallel?</h4>
+      <p class="mb-8 leading-relaxed">
+        Yes. Running both side by side with written exit criteria lowers risk at switch-over. Plan for two to four weeks of overlap, and set a firm end date so reps do not keep double-entering data.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Ready to Move?</h3>
+      <p class="mb-6 leading-relaxed">
+        Ready to migrate from Salesforce to custom CRM without guesswork? Black Zero CRM team offers a migration assessment: we review your data, scope your integrations, and hand you a week-by-week plan built around your renewal date. Explore our <a href="/services/custom-crm-development" class="text-blue-600 hover:underline font-semibold">custom CRM development</a> services, or reach out and we will start with a short discovery call.
+      </p>
+    `,
+  },
+  {
     id: 85,
     slug: 'custom-erp-for-wholesale-distributors-requirements',
     title: 'Custom ERP for Wholesale Distributors: Multi-Warehouse Inventory, EDI, and Order Management Requirements',
