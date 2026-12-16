@@ -3,14 +3,14 @@ import type { Metadata } from "next";
 import CustomCRMClient from "@/components/CustomCRMClient";
 
 export const metadata: Metadata = {
-  title: "Custom CRM Software Development USA | Black Zero",
+  title: "Custom CRM Software Development for US Teams",
   description:
-    "Custom CRM software for US revenue teams: unified WhatsApp, email, and social inbox, AI lead routing, ERP sync. You own 100% of the code. Get a cost estimate.",
+    "Replace per-seat Salesforce or HubSpot fees with a custom CRM: omnichannel inbox, AI lead routing, ERP sync. You own the code. Get an estimate.",
   alternates: {
     canonical: "https://www.blackzero.org/services/custom-crm-development",
   },
   openGraph: {
-    title: "Custom CRM Software Development USA | Black Zero",
+    title: "Custom CRM Software Development for US Teams",
     description:
       "Bespoke B2B CRM platforms, unified omnichannel messaging (WhatsApp, Meta, Email), AI lead triage, and ERP-connected sales pipelines for US enterprises.",
     url: "https://www.blackzero.org/services/custom-crm-development",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom CRM Software Development USA | Black Zero",
+    title: "Custom CRM Software Development for US Teams",
     description:
       "Eliminate recurring per-seat CRM taxes. Build a proprietary omnichannel CRM and sales pipeline engine tailored to your exact B2B revenue workflows.",
     images: ["https://www.blackzero.org/Blogs/blog23.webp"],
