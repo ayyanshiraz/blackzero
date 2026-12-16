@@ -5,7 +5,7 @@ import CustomERPClient from "@/components/CustomERPClient";
 export const metadata: Metadata = {
   title: "Custom ERP Development for US Mid-Market | Black Zero",
   description:
-    "Architect scalable custom ERP software for mid-market and enterprise operations teams. Replace rigid NetSuite or SAP limits with Next.js and PostgreSQL.",
+    "Custom ERP built for COOs and CTOs: multi-entity ledgers, BOM, multi-warehouse inventory. You own 100% of the code. Book a free scoping call.",
   alternates: {
     canonical: "https://www.blackzero.org/services/custom-erp-development",
   },
