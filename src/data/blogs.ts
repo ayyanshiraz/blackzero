@@ -285,7 +285,7 @@ export const blogPostsData: BlogPost[] = [
         Settle your conflict rules before anyone writes code. If two people update the same stock count, who wins: the latest timestamp, the supervisor, or a manual review? Choose one rule per record type and document it. Teams that skip this step end up debugging strange data months later, and offline sync problems are hard to untangle after launch.
       </p>
       <p class="mb-8 leading-relaxed">
-        On the ERP side, the app talks to a REST API layer instead of touching the database directly. That layer handles validation, rate limits and versioning, so an ERP upgrade does not break phones already in the field. Authentication matters just as much: use token-based sign-in tied to your existing identity provider, and expire sessions sensibly. For a deeper look at how these pieces fit, read our guide to <a href="/blogs/enterprise-mobile-app-architecture" class="text-blue-600 hover:underline font-semibold">enterprise mobile app architecture</a>.
+        On the ERP side, the app talks to a REST API layer instead of touching the database directly. That layer handles validation, rate limits and versioning, so an ERP upgrade does not break phones already in the field. Authentication matters just as much: use token-based sign-in tied to your existing identity provider, and expire sessions sensibly. For a deeper look at how these pieces fit, read our guide to <a href="/blogs/erp-mobile-app-development-warehouse-field-service-approvals" class="text-blue-600 hover:underline font-semibold">enterprise mobile app architecture</a>.
       </p>
 
       <h3 class="text-2xl font-semibold mb-4 mt-6">Security and device management</h3>
@@ -449,7 +449,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h3 class="text-2xl font-semibold mb-4 mt-6">What a good vendor quote includes</h3>
       <p class="mb-8 leading-relaxed">
-        A useful quote separates design, development, integrations, testing and project management. It states assumptions, lists exclusions, and explains how change requests are handled. It should also cover post-launch support and say who owns the source code. Check that the proposed structure matches your plans by reading our guide to <a href="/blogs/enterprise-mobile-app-architecture" class="text-blue-600 hover:underline font-semibold">enterprise mobile app architecture</a>. A vendor who cannot explain the technical approach cannot price it reliably.
+        A useful quote separates design, development, integrations, testing and project management. It states assumptions, lists exclusions, and explains how change requests are handled. It should also cover post-launch support and say who owns the source code. Check that the proposed structure matches your plans by reading our guide to <a href="/blogs/erp-mobile-app-development-warehouse-field-service-approvals" class="text-blue-600 hover:underline font-semibold">enterprise mobile app architecture</a>. A vendor who cannot explain the technical approach cannot price it reliably.
       </p>
 
       <h3 class="text-2xl font-semibold mb-4 mt-6">Next Step</h3>
