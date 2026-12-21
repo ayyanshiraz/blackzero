@@ -83,7 +83,7 @@ export const blogPostsData: BlogPost[] = [
         Performance is where the decoupled model tends to shine. Pages can be pre-built and served from a CDN, which keeps response times low during traffic spikes. With incremental static regeneration, individual pages refresh in the background after content changes, so you avoid rebuilding the entire site for one edited headline.
       </p>
       <p class="mb-8 leading-relaxed">
-        Caching gets more deliberate as well. You decide what is cached, for how long, and what triggers a refresh. Integration work, such as connecting an ERP for inventory or a CRM for lead capture, happens through clean API calls instead of plugin workarounds. For a deeper look at the front-end side, read our piece on the <a href="/blogs/nextjs-enterprise-web-platform" class="text-blue-600 hover:underline font-semibold">Next.js enterprise web platform</a>.
+        Caching gets more deliberate as well. You decide what is cached, for how long, and what triggers a refresh. Integration work, such as connecting an ERP for inventory or a CRM for lead capture, happens through clean API calls instead of plugin workarounds. For a deeper look at the front-end side, read our piece on the <a href="/blogs/headless-cms-vs-wordpress-enterprise-website" class="text-blue-600 hover:underline font-semibold">Next.js enterprise web platform</a>.
       </p>
 
       <div class="overflow-x-auto mb-8 mt-4">
