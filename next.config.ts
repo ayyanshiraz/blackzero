@@ -24,18 +24,16 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // Subdomain and host canonicalization redirects
       { source: "/products", has: host("(?:www\\.)?blackzero\\.org"), destination: "https://products.blackzero.org", permanent: true },
       { source: "/products/:slug", has: host("(?:www\\.)?blackzero\\.org"), destination: "https://products.blackzero.org/:slug", permanent: true },
       { source: "/turnitin", has: host("(?:www\\.)?blackzero\\.org"), destination: "https://turnitin.blackzero.org", permanent: true },
       { source: "/products", has: host("products.blackzero.org"), destination: "https://products.blackzero.org", permanent: true },
       { source: "/products/:slug(" + productSlugs + ")", has: host("products.blackzero.org"), destination: "https://products.blackzero.org/:slug", permanent: true },
       { source: "/turnitin", has: host("turnitin.blackzero.org"), destination: "https://turnitin.blackzero.org", permanent: true },
-      { source: `/:path((?!${passthrough}|products$|products/|${productSlugs}$).+)`, has: host("products.blackzero.org"), destination: `${MAIN}/:path`, permanent: false },
-      { source: `/:path((?!${passthrough}|turnitin$).+)`, has: host("turnitin.blackzero.org"), destination: `${MAIN}/:path`, permanent: false },
+      { source: `/:path((?!${passthrough}|products$|products/|${productSlugs}$).+)`, has: host("products.blackzero.org"), destination: `${MAIN}/:path`, permanent: true },
+      { source: `/:path((?!${passthrough}|turnitin$).+)`, has: host("turnitin.blackzero.org"), destination: `${MAIN}/:path`, permanent: true },
       { source: "/:path*", has: [{ type: "host", value: "blackzero.org" }], destination: "https://www.blackzero.org/:path*", permanent: true },
 
-      // Legacy page and service redirects
       { source: "/portfolio", destination: "/projects", permanent: true },
       { source: "/our-team", destination: "/team", permanent: true },
       { source: "/bizvibez-about", destination: "/about", permanent: true },
@@ -46,7 +44,6 @@ const nextConfig: NextConfig = {
       { source: "/services/advanced-websites", destination: "/services/web-portal-development", permanent: true },
       { source: "/services/creative-design-and-animation-studio", destination: "/services/3d-animation-explainer-videos", permanent: true },
 
-      // Existing blog slug redirects
       { source: "/blogs/how-to-check-ai-generated-text", destination: "/blogs/detect-ai-content-for-free", permanent: true },
       { source: "/blogs/free-ai-plagiarism-checker-turnitin-alternative", destination: "/blogs/detect-ai-content-for-free", permanent: true },
       { source: "/blogs/free-ai-plagiarism-checker-usa", destination: "/blogs/detect-ai-content-for-free", permanent: true },
@@ -62,7 +59,6 @@ const nextConfig: NextConfig = {
       { source: "/blogs/high-end-3d-animation-services-usa-transform-brands", destination: "/blogs/high-end-3d-animation-services-usa", permanent: true },
       { source: "/blogs/automated-recurring-billing-software-usa-cash-flow", destination: "/blogs/automated-recurring-billing-software-usa", permanent: true },
 
-      // Duplicate blog consolidation redirects
       { source: "/blogs/custom-erp-development-services-usa-sme-operations", destination: "/blogs/custom-erp-software-development-vs-off-the-shelf-guide", permanent: true },
       { source: "/blogs/custom-enterprise-erp-development-us", destination: "/blogs/custom-erp-software-development-vs-off-the-shelf-guide", permanent: true },
       { source: "/blogs/custom-erp-development-services-usa", destination: "/blogs/custom-erp-software-development-vs-off-the-shelf-guide", permanent: true },
@@ -71,7 +67,6 @@ const nextConfig: NextConfig = {
       { source: "/blogs/evolution-of-ai-seo-usa", destination: "/blogs/what-is-hybrid-seo-ai-search-vs-traditional-seo-2026", permanent: true },
       { source: "/blogs/econometric-consulting-usa-predict-market-trends", destination: "/blogs/ml-models-predict-market-trends-usa", permanent: true },
 
-      // Renamed blog slug redirects
       { source: "/blogs/scaling-business-growth-smart-ai-integration", destination: "/blogs/enterprise-ai-integration-architecture-roi", permanent: true },
       { source: "/blogs/enterprise-data-analytics-business-insights", destination: "/blogs/enterprise-data-analytics-architecture-bi-roi", permanent: true },
       { source: "/blogs/investing-in-digital-marketing-usa-2025", destination: "/blogs/ai-digital-marketing-roi-us-businesses", permanent: true },
