@@ -26,7 +26,7 @@ const Dropdown = ({ title, items, mainHref }: DropdownProps) => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M19 9l-7 7-7-7"></path>
                 </svg>
             </Link>
-            
+
             <div className="absolute top-full left-0 pt-4 opacity-0 group-hover:opacity-100 transition-all duration-300 invisible group-hover:visible z-50 transform translate-y-2 group-hover:translate-y-0">
                 <div className="w-72 bg-black border border-white/10 rounded-[2rem] shadow-2xl py-6 px-2">
                     {items.map((item) => (
@@ -122,16 +122,16 @@ export default function GlobalNavbar() {
 
     return (
         <header className={headerClassName}>
-            <nav 
+            <nav
                 className={navClassName}
                 onMouseEnter={() => setIsHoveringNav(true)}
                 onMouseLeave={() => setIsHoveringNav(false)}
             >
                 {isHoveringNav && (
                     <div className="fixed inset-0 z-[110] pointer-events-none rounded-full overflow-hidden">
-                        <SplashCursor 
-                            COLOR_UPDATE_SPEED={10} 
-                            BACK_COLOR={{ r: 0, g: 0, b: 0 }} 
+                        <SplashCursor
+                            COLOR_UPDATE_SPEED={10}
+                            BACK_COLOR={{ r: 0, g: 0, b: 0 }}
                             SPLAT_RADIUS={0.2}
                         />
                     </div>
@@ -157,9 +157,9 @@ export default function GlobalNavbar() {
                         animation-delay: 0.2s;
                     }
                 `}</style>
-                
+
                 <div className="container mx-auto flex items-center justify-between px-6 md:px-8 lg:px-10 h-14 md:h-16 relative z-[120]">
-                    
+
                     <Link href={`${MAIN_SITE_URL}/`} className="text-white flex items-center gap-3 transition-transform duration-300 hover:scale-105">
                         <div className="w-10 h-10 md:w-11 md:h-11 overflow-hidden rounded-full flex items-center justify-center">
                             <video
@@ -172,7 +172,7 @@ export default function GlobalNavbar() {
                                 tabIndex={-1}
                             />
                         </div>
-                        
+
                         <div className="overflow-hidden relative h-12 w-36 md:h-14 md:w-44 flex flex-col justify-center">
                             <div className="absolute top-1 md:top-1.5 text-base md:text-lg font-extrabold tracking-tight animate-black-loop">
                                 BLACK ZERO
@@ -185,8 +185,8 @@ export default function GlobalNavbar() {
 
                     <div className="hidden lg:flex items-center justify-center flex-grow gap-4 xl:gap-6">
                         <Dropdown title="Services" items={servicesItems} mainHref={`${MAIN_SITE_URL}/services`} />
-                        <Link href={TURNITIN_URL} target="_blank" className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">AI Content Detector</Link>
-                        <Link href={PRODUCTS_URL} target="_blank" className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">Products</Link>
+                        <Link href={TURNITIN_URL} target="_blank" rel="noopener noreferrer" className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">AI Content Detector</Link>
+                        <Link href={PRODUCTS_URL} target="_blank" rel="noopener noreferrer" className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">Products</Link>
                         <Dropdown title="About" items={aboutItems} mainHref={`${MAIN_SITE_URL}/about`} />
                         <Link href={`${MAIN_SITE_URL}/projects`} className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300">Portfolio</Link>
                     </div>
@@ -211,8 +211,8 @@ export default function GlobalNavbar() {
                 {mobileMenuOpen && (
                     <div className="lg:hidden bg-black/95 backdrop-blur-2xl text-white py-8 absolute top-[calc(100%+1rem)] left-0 w-full max-h-[70vh] overflow-y-auto flex flex-col items-center border border-white/10 rounded-[2.5rem] shadow-2xl z-[120]">
                         <MobileDropdown title="Services" items={servicesItems} mainHref={`${MAIN_SITE_URL}/services`} onLinkClick={handleMobileLinkClick} />
-                        <Link href={TURNITIN_URL} target="_blank" className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>AI Content Detector</Link>
-                        <Link href={PRODUCTS_URL} target="_blank" className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>Products</Link>
+                        <Link href={TURNITIN_URL} target="_blank" rel="noopener noreferrer" className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>AI Content Detector</Link>
+                        <Link href={PRODUCTS_URL} target="_blank" rel="noopener noreferrer" className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>Products</Link>
                         <MobileDropdown title="About" items={aboutItems} mainHref={`${MAIN_SITE_URL}/about`} onLinkClick={handleMobileLinkClick} />
                         <Link href={`${MAIN_SITE_URL}/projects`} className="py-4 text-xl font-bold" onClick={handleMobileLinkClick}>Portfolio</Link>
                         <Link href={`${MAIN_SITE_URL}/customized-solutions`} onClick={handleMobileLinkClick} className="mt-6 bg-white text-black px-12 py-4 rounded-full font-bold text-base">

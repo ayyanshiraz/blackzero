@@ -301,6 +301,7 @@ export default function Navbar() {
           <Link
             href={TURNITIN_URL}
             target="_blank"
+            rel="noopener noreferrer"
             className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300"
           >
             AI Content Detector
@@ -308,6 +309,7 @@ export default function Navbar() {
           <Link
             href={PRODUCTS_URL}
             target="_blank"
+            rel="noopener noreferrer"
             className="px-3 py-2 text-white/90 text-base font-bold hover:text-white transition-colors duration-300"
           >
             Products
@@ -371,6 +373,7 @@ export default function Navbar() {
           <Link
             href={TURNITIN_URL}
             target="_blank"
+            rel="noopener noreferrer"
             className="py-4 text-xl font-bold"
             onClick={handleMobileLinkClick}
           >
@@ -379,6 +382,7 @@ export default function Navbar() {
           <Link
             href={PRODUCTS_URL}
             target="_blank"
+            rel="noopener noreferrer"
             className="py-4 text-xl font-bold"
             onClick={handleMobileLinkClick}
           >
