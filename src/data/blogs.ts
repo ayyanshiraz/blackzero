@@ -152,7 +152,7 @@ export const blogPostsData: BlogPost[] = [
         A sound B2B portal architecture has four layers, and keeping them separate saves rework later.
       </p>
       <p class="mb-6 leading-relaxed">
-        The front end is a Next.js app. Server rendering keeps pages quick on slow office networks, and one codebase covers both the login page and the signed-in area. We cover the wider picture in our post on <a href="/blogs/nextjs-enterprise-web-platform" class="text-blue-600 hover:underline font-semibold">enterprise web platform development with Next.js</a>.
+        The front end is a Next.js app. Server rendering keeps pages quick on slow office networks, and one codebase covers both the login page and the signed-in area. We cover the wider picture in our post on <a href="/blogs/https://www.blackzero.org/blogs/customer-portal-development-b2b-companies" class="text-blue-600 hover:underline font-semibold">enterprise web platform development with Next.js</a>.
       </p>
       <p class="mb-6 leading-relaxed">
         Behind it sits an API layer, the only thing the browser talks to. It checks permissions, shapes data and caches heavy queries so your ERP is not hit on every page load.
