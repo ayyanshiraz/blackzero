@@ -18,6 +18,190 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+    id: 90,
+    slug: "customer-portal-development-b2b-companies",
+    title: "Customer Portal Development for B2B Companies: Features, Architecture and Security",
+    date: "December 23, 2026",
+    imageUrl: "/Blogs/blog90.webp",
+    excerpt: "Monday morning in most B2B operations teams looks the same. One buyer emails to ask where their pallets are. Another wants last quarter invoice as a PDF. Customer portal development closes that gap and cuts inbound calls faster than hiring more support staff.",
+    seoTitle: "Customer Portal Development for B2B: Features & Security",
+    metaDescription: "Cut order-status emails with a B2B customer portal. See which features to build first, how the architecture fits your ERP, and security controls to add.",
+    focusKeyPhrase: "customer portal development",
+    seoKeyPhrase: "customer portal development",
+    imgAltText: "B2B customer portal dashboard showing order status, invoices and documents in one view",
+    seoKeywords: [
+      "customer portal development",
+      "B2B customer portal",
+      "B2B portal architecture",
+      "self-service portal features",
+      "ERP-connected portals"
+    ],
+    content: `
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Customer Portal Development for B2B Companies: Features, Architecture and Security</h3>
+      <p class="mb-8 leading-relaxed">
+        Monday morning in most B2B operations teams looks the same. One buyer emails to ask where their pallets are. Another wants last quarter invoice as a PDF. A third needs a certificate that was already sent twice. Nobody is doing anything wrong; customers just have nowhere to look. Customer portal development closes that gap and cuts inbound calls faster than hiring more support staff. If you are weighing a build, our <a href="/services/web-portal-development" class="text-blue-600 hover:underline font-semibold">custom web portal development</a> service shows how we scope one.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">What a B2B customer portal should do</h3>
+      <p class="mb-6 leading-relaxed">
+        A B2B customer portal is a secured website where your customers handle routine account work without contacting you. They check an order, pull a document, pay a bill, and raise a ticket. That is the whole job.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        The test is simple: if a customer currently emails your team for something that already lives in your systems, the portal should answer it. Consumer sites chase engagement. A portal wants the opposite, fewer visits and fewer questions, because the answer is already on screen. The best self-service portal features are the ones that kill a recurring email, so start by counting which requests your team repeats most.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Core features</h3>
+      <p class="mb-6 leading-relaxed">
+        Four feature groups cover most of what customers ask for. The matrix after them shows how to phase the work.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">Accounts, SSO and roles</h4>
+      <p class="mb-6 leading-relaxed">
+        Customers should not juggle yet another password. Support single sign-on (SSO) through their own company directory, so access ends the day someone leaves. Then add role-based access control: a buyer sees orders, a finance contact sees invoices, an admin manages users. Five clear roles beat twenty nobody remembers.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">Orders and shipment status</h4>
+      <p class="mb-6 leading-relaxed">
+        Order tracking is usually the biggest email reducer. Show status, promised date, carrier and tracking link on one screen, pulled live from your order system. Add a line-level view for partial shipments, because that is where customers get confused. Search by PO number saves everyone time.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">Invoices and payments</h4>
+      <p class="mb-6 leading-relaxed">
+        Let customers view, download and dispute invoices in one place, with open balances at the top. Invoice payments by card or bank transfer shorten collection time, and payment status flows back to accounting so nobody re-keys receipts. Show credit notes beside the invoices they offset.
+      </p>
+
+      <h4 class="text-xl font-semibold mb-2 mt-4">Documents and support tickets</h4>
+      <p class="mb-6 leading-relaxed">
+        Keep certificates, contracts and delivery notes in a searchable library tagged by order. Next to it, a ticket form tied to a specific order or invoice means your team gets context up front instead of asking for it. Customers see ticket status without chasing anyone.
+      </p>
+
+      <div class="overflow-x-auto mb-8 mt-4">
+        <table class="min-w-full bg-white border border-gray-200">
+          <thead>
+            <tr class="bg-gray-100 border-b border-gray-200">
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Feature</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Customer problem solved</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Data source</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Build complexity</th>
+              <th class="py-3 px-4 text-left font-semibold text-gray-700">Phase</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">SSO and role-based access</td>
+              <td class="py-3 px-4 text-gray-600">Too many logins, unclear who sees what</td>
+              <td class="py-3 px-4 text-gray-600">Identity provider</td>
+              <td class="py-3 px-4 text-gray-600">Medium</td>
+              <td class="py-3 px-4 text-gray-600">MVP</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Order tracking</td>
+              <td class="py-3 px-4 text-gray-600">Where is my order? emails</td>
+              <td class="py-3 px-4 text-gray-600">ERP, carrier feeds</td>
+              <td class="py-3 px-4 text-gray-600">Medium</td>
+              <td class="py-3 px-4 text-gray-600">MVP</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Invoice view and payment</td>
+              <td class="py-3 px-4 text-gray-600">Chasing copies, slow payment</td>
+              <td class="py-3 px-4 text-gray-600">ERP, payment gateway</td>
+              <td class="py-3 px-4 text-gray-600">High</td>
+              <td class="py-3 px-4 text-gray-600">MVP</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Document library</td>
+              <td class="py-3 px-4 text-gray-600">Re-requesting certificates</td>
+              <td class="py-3 px-4 text-gray-600">Document storage</td>
+              <td class="py-3 px-4 text-gray-600">Low</td>
+              <td class="py-3 px-4 text-gray-600">MVP</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Notifications</td>
+              <td class="py-3 px-4 text-gray-600">Hearing about delays too late</td>
+              <td class="py-3 px-4 text-gray-600">Order and billing events</td>
+              <td class="py-3 px-4 text-gray-600">Low</td>
+              <td class="py-3 px-4 text-gray-600">MVP</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Support tickets</td>
+              <td class="py-3 px-4 text-gray-600">Issues buried in email threads</td>
+              <td class="py-3 px-4 text-gray-600">CRM, helpdesk</td>
+              <td class="py-3 px-4 text-gray-600">Medium</td>
+              <td class="py-3 px-4 text-gray-600">Version 2</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 text-gray-800">Multi-location account hierarchy</td>
+              <td class="py-3 px-4 text-gray-600">Branches cannot see their own orders</td>
+              <td class="py-3 px-4 text-gray-600">ERP, CRM</td>
+              <td class="py-3 px-4 text-gray-600">High</td>
+              <td class="py-3 px-4 text-gray-600">Version 2</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 text-gray-800">Usage dashboards</td>
+              <td class="py-3 px-4 text-gray-600">No view of spend or volume</td>
+              <td class="py-3 px-4 text-gray-600">Data warehouse</td>
+              <td class="py-3 px-4 text-gray-600">High</td>
+              <td class="py-3 px-4 text-gray-600">Version 2</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Reference architecture</h3>
+      <p class="mb-6 leading-relaxed">
+        A sound B2B portal architecture has four layers, and keeping them separate saves rework later.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        The front end is a Next.js app. Server rendering keeps pages quick on slow office networks, and one codebase covers both the login page and the signed-in area. We cover the wider picture in our post on <a href="/blogs/nextjs-enterprise-web-platform" class="text-blue-600 hover:underline font-semibold">enterprise web platform development with Next.js</a>.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        Behind it sits an API layer, the only thing the browser talks to. It checks permissions, shapes data and caches heavy queries so your ERP is not hit on every page load.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        An identity provider handles login, single sign-on (SSO) and session tokens. Do not build this part yourself.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        Underneath, API integration connects the portal to your ERP and CRM. That is where ERP-connected portals earn their keep: orders and invoices stay in the system of record, and the portal reads from it rather than keeping a second copy that drifts.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        Finally, a multi-tenant architecture keeps each customer data apart. Every query carries a tenant ID, enforced in the API and the database, not only in the interface.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Security and compliance controls</h3>
+      <p class="mb-6 leading-relaxed">
+        Your B2B customer portal will hold pricing, contracts and payment history, so treat it like a finance system.
+      </p>
+      <ul class="list-disc pl-6 mb-6 space-y-2">
+        <li><strong>Least privilege:</strong> give every user and service only what the job needs. Role-based access control should be enforced on the server for each request, never just hidden in the interface.</li>
+        <li><strong>Audit logging:</strong> record who viewed, downloaded or changed what, and when. A tamper-resistant audit log settles disputes fast and answers most customer security questionnaires.</li>
+        <li><strong>Encryption:</strong> TLS in transit, plus encrypted storage for documents and database backups.</li>
+        <li><strong>Session handling:</strong> short-lived tokens, automatic timeouts, and forced sign-out when an account is disabled in the customer directory.</li>
+      </ul>
+      <p class="mb-8 leading-relaxed">
+        If customers ask for SOC 2 or ISO 27001 evidence, plan for it early. Retrofitting costs far more.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Build phases</h3>
+      <p class="mb-6 leading-relaxed">
+        Ship a small version first and let real usage steer the rest.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        The MVP covers single sign-on (SSO) with roles, order tracking, invoice view with invoice payments, a document library and notifications. Pilot it with one customer group, ideally the one that sends you the most email. Good B2B portal architecture pays off here, because adding Version 2 should not mean rewriting the base.
+      </p>
+      <p class="mb-6 leading-relaxed">
+        Version 2 brings support tickets, multi-location accounts and usage dashboards. By then you will see which screens people actually open, so resist adding self-service portal features on instinct alone.
+      </p>
+      <p class="mb-8 leading-relaxed">
+        Budget for upkeep as well. Integrations change, customers ask for exports, and security reviews come around every year. Treat customer portal development as a product, not a one-off project.
+      </p>
+
+      <h3 class="text-2xl font-semibold mb-4 mt-6">Next step</h3>
+      <p class="mb-6 leading-relaxed">
+        If your team spends hours each week answering status emails, a scoping call is a low-risk place to start. We will match your most repeated customer requests to portal features, check what your ERP and CRM can expose, and hand back a phased plan with honest effort ranges. Book a call to talk through customer portal development for your business, and bring a few recent support emails. They tell us more than any requirements document. Our <a href="/contact" class="text-blue-600 hover:underline font-semibold">custom web portal development team</a> will take it from there.
+      </p>
+    `,
+  },
+  {
     id: 89,
     slug: "headless-cms-vs-wordpress-enterprise-website",
     title: "Headless CMS vs WordPress for an Enterprise Website: An Engineering Comparison",
